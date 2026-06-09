@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Podcast</title>
+</head>
+
+<body>
+
+    <h1>Podcast da Julia 🎙️</h1>
+
+    <!-- Menu -->
+    <nav>
+        <a href="#">Episódio 1</a> |
+        <a href="#">Episódio 2</a> |
+        <a href="#">Episódio 3</a>
+    </nav>
+
+    <hr>
+
+    <!-- Artigo -->
+    <article>
+
+        <h2>Episódio Especial</h2>
+
+        <p>
+            Neste episódio falamos sobre tecnologia,
+            internet e notícias.
+        </p>
+
+        <!-- Áudio -->
+        <h3>Ouça o podcast:</h3>
+
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+        </audio>
+
+        <br><br>
+
+        <!-- Vídeo -->
+        <h3>Assista ao videocast:</h3>
+
+        <video width="300" controls>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+
+    </article>
+
+</body>
+
+</html>

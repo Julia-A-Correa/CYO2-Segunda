@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Café da Manhã</title>
+</head>
+
+<body>
+
+    <h1>Cafeteria Sabor & Arte ☕</h1>
+
+    <h2>Promoção Especial!</h2>
+
+    <p>
+        Venha experimentar nossos cafés e salgados com preços incríveis!
+    </p>
+
+    <img src="https://via.placeholder.com/250"
+         alt="Imagem de café">
+
+    <h3>Cardápio</h3>
+
+    <table border="1">
+
+        <tr>
+            <th>Produto</th>
+            <th>Preço</th>
+        </tr>
+
+        <tr>
+            <td>Café Expresso</td>
+            <td>R$ 5,00</td>
+        </tr>
+
+        <tr>
+            <td>Pão de Queijo</td>
+            <td>R$ 4,00</td>
+        </tr>
+
+    </table>
+
+    <p>
+        Faça seu pedido pelo
+        <a href="https://www.whatsapp.com" target="_blank">
+            WhatsApp
+        </a>
+    </p>
+
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&display=swap');
+
+body {
+    background-color: #000000;
+    color: #8B8DFF;
+    font-family: "Fontdiner Swanky", serif;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+#container {
+    min-height :100vh;
+    display: flex;
+}
+
+header {
+    width: 40%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animação do H1, Volta */
+h1 {
+    font-size: 59px;
+    width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-align: center;
+    animation:
+     typing 2.2s steps(24) forwards,
+     blink 0.75s step-end infinite;
+    border-right: 3px solid #8B8DFF;
+}
+
+a {
+    text-decoration: none;
+}
+
+@keyframes typing {
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blimk {
+    0%, 100% {
+        border-color: #2d0257;
+    }
+    50% {
+        border-color:transparent;
+    }
+}
+
+/* -------------------- */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+nav ul li a {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    transition: 2s;
+}
+
+
+nav ul li a:hover {
+    color: #8103FF;
+
+}
+
+/* lado direito do projeto*/
+#conteudo-principal {
+    width: 60%;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 36px;
+}
+
+.area-info {
+    background-color:#4d0497;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border: 1px solid #7c00f8;
+    box-shadow: 0 4px 30px #8103FF;
+    transition: 0.5s;
+}
+
+.area-info:hover {
+    border: #7c00f8;
+    box-shadow: 0 4px 30px #8f5bc4, 0 4px 30px #4d0497;
+}
+
+.area-info h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #7c00f8;
+    padding-bottom: 10px;
+    color: #7c00f8
+}
+.area-info p {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    max-width 480px;
+    color:#7c00f8;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #2d0257;
+    border: 1px solid #723aaa;
+    border-radius: 12px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px)
+     box-shadow
+     0 4px 30px #8f5bc4,
+     0 4px 30px #4d0497;
+}
+
+.skills-wrap {
+    display: flex;
+    gap: 10px;
+}
+
+.skill-tag {
+    background-color: #2d0257;
+    border: 1px solid #723aaa;
+    color: #723aaa;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 20px;
+    transition: 0.8s;
+}
+
+.skill-tag:hover {
+    background-color: #2c1f38;
+     box-shadow: 0 4px 30px #8f5bc4, 0 4px 30px #4d0497;
+}
+

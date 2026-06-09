@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Página</title>
+</head>
+
+<body>
+
+    <h1>Olá, eu sou a Julia!</h1>
+
+    <p>
+        Estou aprendendo <strong>HTML</strong> e criando minha primeira página.
+    </p>
+
+    <img src="https://via.placeholder.com/150" alt="Imagem exemplo">
+
+    <h2>Meus hobbies</h2>
+    <ul>
+        <li>Estudar jornalismo</li>
+        <li>jogar xadrez</li>
+    </ul>
+
+    <p>
+        Acesse:
+        <a href="https://www.youtube.com" target="_blank">YouTube</a>
+    </p>
+
+</body>
+
+</html>
